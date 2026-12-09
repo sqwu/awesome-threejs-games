@@ -1,18 +1,18 @@
 ---
-name: 失效链接
-about: 报告清单中失效或错误的链接
-title: "Broken link: 游戏名"
+name: Broken link
+about: Report a broken or wrong link in the list
+title: "Broken link: Game Name"
 labels: "bug"
 assignees: ''
 ---
 
-## 问题链接
+## Problem Link
 
-- **所在分类**：
-- **游戏名称**：
-- **失效的链接**：
-- **问题类型**：无法访问 / 跳转到错误页面 / 其他
+- **Category**:
+- **Game name**:
+- **Broken URL**:
+- **Issue type**: Unreachable / redirects to wrong page / other
 
-## 备注
+## Notes
 
-<!-- 如能找到正确的替代链接，请一并提供 -->
+<!-- If you found a correct replacement link, please include it -->

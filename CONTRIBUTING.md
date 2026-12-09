@@ -1,42 +1,42 @@
-# 贡献指南
+# Contributing
 
-感谢你帮助完善这份 Three.js 游戏清单！🎉
+Thanks for helping improve this Three.js game list! 🎉
 
-## 收录标准
+## Inclusion Criteria
 
-提交前请确认你的游戏满足以下条件：
+Before submitting, please confirm your game meets these conditions:
 
-- ✅ 使用 **Three.js**（或 react-three-fiber）作为主要渲染技术
-- ✅ 是**可玩的游戏**，而非纯展示 / 作品集 / 工具
-- ✅ 提供**在线试玩地址**（必需），有源码地址更佳
-- ✅ 尚未被本清单收录（可先搜索确认）
+- ✅ Uses **Three.js** (or react-three-fiber) as the main rendering technology
+- ✅ Is a **playable game**, not a pure showcase / portfolio / tool
+- ✅ Provides a **playable link** (required); a source link is a plus
+- ✅ Not already listed (search first to confirm)
 
-## 如何提交
+## How to Contribute
 
-1. Fork 本仓库
-2. 在对应的分类表格中按格式添加一行，或新建分类
-3. 信息尽量准确：游戏名、一句话简介、试玩链接、源码链接（如有）、热度依据
-4. 提交 Pull Request，标题格式：`Add <游戏名>`
+1. Fork this repository
+2. Add a row in the correct category table following the format below, or create a new category
+3. Keep the info accurate: game name, one-line description, play link, source link (if any), popularity basis
+4. Open a Pull Request with the title format: `Add <Game Name>`
 
-### 条目格式
+### Entry Format
 
-| 字段 | 说明 |
+| Field | Description |
 |---|---|
-| 游戏名 | 加粗，官方名称 |
-| 简介 | 一句话，突出亮点（技术/玩法） |
-| 试玩 | `[▶](url)` 链接 |
-| 源码 | `[GitHub](url)` 链接，没有则填 `—` |
-| 热度 | 可选，如 star 数、播放量 |
+| Game name | Bold, official name |
+| Description | One line highlighting the standout (tech / gameplay) |
+| Play | `[▶](url)` link |
+| Source | `[GitHub](url)` link, or `—` if none |
+| Popularity | Optional, e.g. stars, play counts |
 
-## 其他贡献
+## Other Contributions
 
-- 🐛 发现失效链接？提 Issue 或直接 PR 修复
-- 💡 想新增分类？欢迎在 Issue 中讨论
-- 📝 文案、翻译、排版改进都欢迎
+- 🐛 Spotted a broken link? Open an issue or fix it via PR
+- 💡 Want to add a category? Discuss it in an issue first
+- 📝 Copy, translation, formatting improvements are all welcome
 
-## 行为准则
+## Code of Conduct
 
-请保持友善、尊重他人。不要提交恶意链接或与 Three.js 无关的内容。
+Be kind and respectful. Don't submit malicious links or content unrelated to Three.js.
 
 ---
 

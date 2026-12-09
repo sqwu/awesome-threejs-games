@@ -1,26 +1,26 @@
 ---
-name: 推荐新游戏
-about: 推荐一款用 Three.js 开发的游戏加入清单
-title: "Add: 游戏名"
+name: Suggest a game
+about: Recommend a Three.js game to be added to the list
+title: "Add: Game Name"
 labels: "new game"
 assignees: ''
 ---
 
-## 游戏信息
+## Game Info
 
-- **游戏名称**：
-- **一句话简介**：
-- **在线试玩地址**：
-- **源码地址**（如有）：
-- **使用的技术**：Three.js / react-three-fiber / WebGPU / 其他
-- **热度依据**（可选）：star 数、播放量、榜单排名等
+- **Game name**:
+- **One-line description**:
+- **Playable URL**:
+- **Source URL** (if any):
+- **Tech used**: Three.js / react-three-fiber / WebGPU / other
+- **Popularity basis** (optional): stars, play counts, ranking, etc.
 
-## 推荐理由
+## Why recommend it
 
-<!-- 为什么值得收录？有什么亮点？ -->
+<!-- What makes it stand out? -->
 
-## 确认
+## Checklist
 
-- [ ] 我确认该游戏使用 Three.js 开发
-- [ ] 我确认试玩链接可正常访问
-- [ ] 我搜索过，该游戏尚未被收录
+- [ ] I confirm this game is built with Three.js
+- [ ] I confirm the play link works
+- [ ] I searched and this game is not already listed
