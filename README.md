@@ -92,6 +92,7 @@ Ranked by real-time play counts from [Foundplay](https://foundplay.io/made-with/
 | **PaletteRider** | Cycle through cities built from famous paintings | [▶](https://aashishgtbit.github.io/PaletteRider) | [GitHub](https://github.com/Aashishgtbit/PaletteRider) |
 | **SCORCH — Desert Pod Racing** | Desert pod racing, procedural track | [▶](https://scortch-podracer.netlify.app/) | — |
 | **Sunsprint / Tableparty Kart** | Kart racing, drift boost + AI racers | [▶](https://tableparty.io/kart) | — |
+| **Volan** | Drive across the whole of Slovenia on its real roads, 39 cars | [▶](https://volan.xtrslab.com/?lang=en) | — |
 
 ### Shooting / FPS
 
@@ -157,6 +158,8 @@ Ranked by real-time play counts from [Foundplay](https://foundplay.io/made-with/
 | **Tupi** | Canoe fleet down a rainy mangrove river | [▶](https://www.rubenmarcus.dev/demos/tupi/) | — |
 | **Cloudkeep** | Airship exploration of floating islands | [▶](https://github.com/0xmariowu/cloudkeep) | [GitHub](https://github.com/0xmariowu/cloudkeep) |
 | **Antikythera** | Dive underwater, assemble ancient mechanism, predict an eclipse | [▶](https://0xmariowu.github.io/awesome-threejs-games/) | — |
+| **Ikar** | Flight simulator over the whole Earth, live weather and live air traffic | [▶](https://ikar.xtrslab.com/?lang=en) | — |
+| **Smuk** | Ski 37 real resorts in Slovenia and Austria in their current weather | [▶](https://smuk.xtrslab.com/?lang=en) | — |
 
 ---
 
