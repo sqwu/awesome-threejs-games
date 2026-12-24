@@ -109,6 +109,7 @@ Ranked by real-time play counts from [Foundplay](https://foundplay.io/made-with/
 | **skyfall** | WebGPU 3D air-combat game | [▶](https://atulr.com/skyfall) | [GitHub](https://github.com/a7ul/skyfall) |
 | **Mission Shadow** | Browser 3D stealth game | [▶](https://foundplay.io/games/mission-shadow) | — |
 | **Drone Interceptor** | Programmable C-RAM gun game | [▶](https://discourse.threejs.org/c/showcase/7/l/latest?page=7) | — |
+| **Nightfall Heist** | Co-op bank heist: two robbers online plus a hacker on a phone, then a car chase and a plane escape | [▶](https://nightfall-heist.onrender.com/) | — |
 
 ### RPG / Action Adventure
 
