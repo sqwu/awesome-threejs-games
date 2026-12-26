@@ -145,6 +145,7 @@ Ranked by real-time play counts from [Foundplay](https://foundplay.io/made-with/
 
 | Game | Description | Play | Source |
 |---|---|---|---|
+| **Dogfight '44** | WWII flight combat with 35 aircraft, AI duels and WebRTC multiplayer | [▶](https://smartalb.github.io/dogfight-44/) | [GitHub](https://github.com/SmartALB/dogfight-44) |
 | **Lantern Valley** | Cozy valley: farm, fish, care for pets | [▶](https://lanternvalley.vercel.app/) | — |
 | **RED SANDS** | Horseback open-world western | [▶](https://red-sands.vercel.app/) | — |
 | **The Boss of Mong Kok** | Open-world crime in Mong Kok, Hong Kong | [▶](https://mongkok-story.vercel.app/) | — |

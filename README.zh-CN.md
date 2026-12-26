@@ -145,6 +145,7 @@
 
 | 游戏 | 简介 | 试玩 | 源码 |
 |---|---|---|---|
+| **Dogfight '44** | 二战空战模拟，提供 35 款飞机，支持 AI 对战和 WebRTC 多人联机 | [▶](https://smartalb.github.io/dogfight-44/) | [GitHub](https://github.com/SmartALB/dogfight-44) |
 | **Lantern Valley** | 种田钓鱼养宠物的治愈山谷 | [▶](https://lanternvalley.vercel.app/) | — |
 | **RED SANDS** | 骑马西部开放世界 | [▶](https://red-sands.vercel.app/) | — |
 | **The Boss of Mong Kok** | 香港旺角开放世界犯罪 | [▶](https://mongkok-story.vercel.app/) | — |
