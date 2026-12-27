@@ -181,6 +181,7 @@ These projects have full source code on GitHub — great for learning, remixing 
 | **cayley-flight-simulator** | Browser flight sim, lifting-line wings + live weather | — | JavaScript / MIT | [Play](https://lauramionel.github.io/cayley-flight-simulator) · [Source](https://github.com/lauramionel/cayley-flight-simulator) |
 | **castle-valley** | Playable Three.js game painted in oil brush strokes | — | TypeScript | [Play](https://omw-game.kimaki.dev) · [Source](https://github.com/remorses/castle-valley) |
 | **the-lost-storm** | Isometric action RPG | — | TypeScript / MIT | [Play](https://theloststorm.com/) · [Source](https://github.com/marginsystems/the-lost-storm) |
+| **Paper Generals** | Play chess, xiangqi and shogi with stand-up paper pieces on a Three.js board, or switch to 2D Canvas | — | TypeScript / Apache-2.0 (code) | [Play](https://papergenerals.com/) · [Source](https://github.com/hehehai/papergenerals) |
 | **valley-ride** | WebGPU valley horseback ride | — | TypeScript / MIT | [Play](https://starknightt.github.io/valley-ride) · [Source](https://github.com/StarKnightt/valley-ride) |
 | **ex-baron** | Baron driving game | — | TypeScript / BSD-2 | [Play](https://baron.by.dai.studio/) · [Source](https://github.com/dai-studio/ex-baron) |
 | **skyfall** | WebGPU 3D air combat | — | JavaScript | [Play](https://atulr.com/skyfall) · [Source](https://github.com/a7ul/skyfall) |
