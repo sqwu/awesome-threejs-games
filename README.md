@@ -140,6 +140,7 @@ Ranked by real-time play counts from [Foundplay](https://foundplay.io/made-with/
 | **GoPuzzleGo** | Jigsaw puzzles in Three.js, car-paint metals + planets | [▶](https://discourse.threejs.org/c/showcase/7/l/latest?page=7) | — |
 | **zigzag** | 3D ZigZag, React Three Fiber | [▶](https://www.repo.uno/l/javascript/t/threejs-game/1) | [GitHub](https://github.com/michaelkolesidis/zigzag) |
 | **rock-paper-scissors-3d** | Classic RPS in 3D | [▶](https://www.repo.uno/l/javascript/t/threejs-game/1) | [GitHub](https://github.com/michaelkolesidis/rock-paper-scissors-3d) |
+| **This is not great Miegakure, Just a tribute** | Unofficial tribute to Marc ten Bosch’s Miegakure. Turn a 4D garden to reveal hidden bridges. | [▶](https://metaskepsis.com/games/miegakure-tribute/) | [GitHub](https://github.com/artnoage/miegakure-tribute) |
 
 ### Simulation / Open World
 
